@@ -1,6 +1,8 @@
 [package]
-name = "selfhosted_analytics_pipeline"
+name = "analytics-pipeline"
 version = "0.1.0"
 edition = "2024"
+
+[workspace]
 
 [dependencies]
